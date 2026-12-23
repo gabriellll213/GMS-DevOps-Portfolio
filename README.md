@@ -1,5 +1,3 @@
-<img src="logo-gms.jpg" width="300" alt="Logo GMS">
-
 # Gabriel Marques Santos
 
 ### GMS | Infraestrutura • Cloud • DevOps
