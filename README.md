@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="assets/logo-gms.jpg" width="180" alt="Logo GMS">
+</p>
 <div align="center">
 
 # Gabriel Marques Santos
