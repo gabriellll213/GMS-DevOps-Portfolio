@@ -1,6 +1,6 @@
 <div align="center">
 
-# Gabriel MS
+# # Gabriel Marques Santos
 
 ### GMS | Infraestrutura • Cloud • DevOps
 
