@@ -4,7 +4,7 @@
   Gabriel Marques Santos
 </h1>
 
-# Infraestrutura • Cloud • DevOps
+### Infraestrutura | Linux | Cloud | DevOps
 
 **SEMPRE APRENDENDO E EVOLUINDO!**
 
