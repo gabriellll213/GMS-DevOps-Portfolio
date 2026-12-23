@@ -4,7 +4,7 @@
   Gabriel Marques Santos
 </h1>
 
-### GMS | Infraestrutura • Cloud • DevOps
+Infraestrutura • Cloud • DevOps
 
 **SEMPRE APRENDENDO E EVOLUINDO!**
 
